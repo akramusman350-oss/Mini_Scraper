@@ -107,11 +107,6 @@ Response: `{"access_token": "eyJ...", "token_type": "bearer"}`
 
 ---
 
-## Default Credentials
+## Credentials
 
-| Field    | Value    |
-|----------|----------|
-| Username | `admin`  |
-| Password | `secret` |
-
-Change `DEMO_USERNAME` and `DEMO_PASSWORD` in `.env` before deploying.
+Set `DEMO_USERNAME` and `DEMO_PASSWORD` in your `.env` file (see `.env.example`).
