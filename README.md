@@ -45,7 +45,7 @@ Create the database:
 
 ### 4. Scrape data
 
-    uv run scrape.py
+    uv run python scrape.py
 
 ### 5. Start the API
 
@@ -65,7 +65,7 @@ Starts PostgreSQL, runs migrations, and starts the API automatically.
 
 To scrape inside Docker:
 
-    docker-compose exec api uv run scrape.py
+    docker-compose exec api uv run python scrape.py
 
 ---
 
@@ -74,8 +74,7 @@ To scrape inside Docker:
 ### POST /auth/login — Get JWT token
 
     curl -X POST http://localhost:8000/auth/login \
-      -H "Content-Type: application/json" \
-      -d '{"username": "admin", "password": "secret"}'
+      -d "username=<your_username>&password=<your_password>"
 
 Response: `{"access_token": "eyJ...", "token_type": "bearer"}`
 
